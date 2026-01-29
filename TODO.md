@@ -1,0 +1,4 @@
+- [x] Identify the issue: is_logged_in() function missing causing PHP fatal error
+- [x] Define is_logged_in() function in Php/header.php
+- [x] Modify Customer/login.php to set PHP session on login
+- [x] Test the fix by checking if Customer/index.php loads properly
